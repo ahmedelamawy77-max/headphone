@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سماعات ProSound | تجربة BHA الاحترافية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* خاصية التمرير السلس */
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Cairo', sans-serif; background-color: #0f172a; color: white; }
+        
+        .hero-gradient { background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%); }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .input-field { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); transition: all 0.3s; }
+        .input-field:focus { border-color: #3b82f6; outline: none; background: rgba(255, 255, 255, 0.1); }
+        .btn-glow:hover { box-shadow: 0 0 25px rgba(59, 130, 246, 0.6); transform: translateY(-3px); }
+        .step-number { background: linear-gradient(45deg, #3b82f6, #8b5cf6); }
+        
+        /* إخفاء السكرول بار لتحسين المظهر */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-[100] glass py-4 px-4 md:px-10 flex justify-between items-center">
+        <div class="text-2xl font-black text-blue-500 tracking-tighter">BHA <span class="text-white">SOUND</span></div>
+        
+        <div class="hidden lg:flex gap-8 font-bold text-sm text-gray-300">
+            <a href="#home" class="hover:text-blue-500 transition-colors">الرئيسية</a>
+            <a href="#features" class="hover:text-blue-500 transition-colors">المميزات</a>
+            <a href="#how-it-works" class="hover:text-blue-500 transition-colors">كيفية الطلب</a>
+            <a href="#specs" class="hover:text-blue-500 transition-colors">المواصفات</a>
+            <a href="#faq" class="hover:text-blue-500 transition-colors">الأسئلة</a>
+        </div>
+
+        <a href="#contact" class="bg-blue-600 px-6 py-2 rounded-full font-bold text-sm btn-glow transition-all">اطلب الآن</a>
+    </nav>
+
+    <section id="home" class="hero-gradient min-h-screen flex flex-col items-center justify-center pt-32 pb-20 px-6 text-center">
+        <div class="max-w-4xl">
+            <span class="bg-blue-600/20 text-blue-400 border border-blue-500/50 text-xs font-bold px-4 py-1 rounded-full mb-6 inline-block">تصميم BHA الاحترافي</span>
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight tracking-tight">صوت نقي.. <br><span class="text-blue-500">لعالم مليء بالضجيج</span></h1>
+            <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto">استمتع بأحدث تقنيات الصوت المحيطي وعزل الضوضاء النشط في سماعة واحدة بتصميم مذهل.</p>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" class="w-full max-w-md mx-auto rounded-3xl shadow-2xl mb-12 transform hover:scale-105 transition-all duration-700">
+        </div>
+    </section>
+
+    <section id="features" class="py-24 bg-[#0a0f1a]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">لماذا ProSound؟</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-10 bg-white/5 rounded-3xl text-center border border-white/10 hover:border-blue-500 transition-all">
+                    <div class="text-5xl mb-6">🔋</div>
+                    <h3 class="text-2xl font-bold mb-4">بطارية 40 ساعة</h3>
+                    <p class="text-gray-400">طاقة تدوم لأيام من الاستخدام المتواصل دون الحاجة لإعادة الشحن.</p>
+                </div>
+                <div class="p-10 bg-white/5 rounded-3xl text-center border border-blue-500 transition-all scale-105 shadow-xl shadow-blue-500/10">
+                    <div class="text-5xl mb-6">🔇</div>
+                    <h3 class="text-2xl font-bold mb-4">عزل ANC احترافي</h3>
+                    <p class="text-gray-400">افصل نفسك تماماً عن محيطك بضغطة زر وركز في إبداعك.</p>
+                </div>
+                <div class="p-10 bg-white/5 rounded-3xl text-center border border-white/10 hover:border-blue-500 transition-all">
+                    <div class="text-5xl mb-6">📡</div>
+                    <h3 class="text-2xl font-bold mb-4">بلوتوث 5.3</h3>
+                    <p class="text-gray-400">اتصال فائق السرعة وبدون أي تأخير في الصوت (Zero Latency).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="py-24 px-6 bg-slate-900/50">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-20 underline decoration-blue-500 underline-offset-8">كيف تحصل عليها؟</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative text-center">
+                <div class="relative">
+                    <div class="step-number w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6 shadow-lg shadow-blue-500/40">1</div>
+                    <h4 class="text-xl font-bold mb-2 font-black">املأ البيانات</h4>
+                    <p class="text-gray-400">سجل اسمك ورقمك في الفورم بالأسفل.</p>
+                </div>
+                <div class="relative">
+                    <div class="step-number w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6 shadow-lg shadow-purple-500/40">2</div>
+                    <h4 class="text-xl font-bold mb-2 font-black">تأكيد الطلب</h4>
+                    <p class="text-gray-400">سنتصل بك خلال أقل من ساعة لتأكيد الشحن.</p>
+                </div>
+                <div class="relative">
+                    <div class="step-number w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6 shadow-lg shadow-blue-500/40">3</div>
+                    <h4 class="text-xl font-bold mb-2 font-black">الاستلام والدفع</h4>
+                    <p class="text-gray-400">ادفع فقط عند استلام المنتج وتجربته بنفسك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="specs" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto bg-white/5 p-10 rounded-[3rem] border border-white/10 shadow-2xl">
+            <h2 class="text-3xl font-black mb-10 text-blue-500 italic uppercase">المواصفات التقنية:</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-y-6 text-lg border-t border-white/10 pt-8">
+                <div class="flex justify-between md:ml-10 border-b border-white/5 pb-2">
+                    <span class="text-gray-400">نوع المحرك (Driver):</span><span class="font-bold">40mm Dynamic</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-gray-400">الاستجابة الترددية:</span><span class="font-bold">20Hz - 20kHz</span>
+                </div>
+                <div class="flex justify-between md:ml-10 border-b border-white/5 pb-2">
+                    <span class="text-gray-400">وقت الشحن:</span><span class="font-bold">1.5 ساعة (كامل)</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-gray-400">الوزن:</span><span class="font-bold">250 جرام فقط</span>
+                </div>
+                <div class="flex justify-between md:ml-10 border-b border-white/5 pb-2">
+                    <span class="text-gray-400">منفذ الشحن:</span><span class="font-bold">USB Type-C</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-gray-400">اللون:</span><span class="font-bold text-blue-400">أسود ملكي</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 px-6 bg-[#0a0f1a]">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-black mb-12 text-center italic">أسئلة تهمك (FAQ)</h2>
+            <div class="space-y-4">
+                <details class="bg-white/5 p-6 rounded-2xl cursor-pointer group border border-white/10">
+                    <summary class="font-bold flex justify-between items-center text-lg">هل يوجد ضمان؟ <span class="text-blue-500 text-2xl transition-transform group-open:rotate-45">+</span></summary>
+                    <p class="mt-4 text-gray-400 border-r-2 border-blue-500 pr-4">نعم، ضمان عام كامل ضد عيوب الصناعة مع استبدال فوري للمنتج.</p>
+                </details>
+                <details class="bg-white/5 p-6 rounded-2xl cursor-pointer group border border-white/10">
+                    <summary class="font-bold flex justify-between items-center text-lg">هل السماعة مريحة مع النظارات؟ <span class="text-blue-500 text-2xl transition-transform group-open:rotate-45">+</span></summary>
+                    <p class="mt-4 text-gray-400 border-r-2 border-blue-500 pr-4">بالتأكيد، وسادات الميموري فوم مصممة لتقليل الضغط وتناسب مستخدمي النظارات.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto bg-blue-900/10 p-8 md:p-12 rounded-[2.5rem] border border-blue-500/20 shadow-3xl">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black mb-4 tracking-tighter italic">اطلبها الآن</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto rounded-full mb-4"></div>
+                <p class="text-gray-400 font-bold">باقي 5 قطع فقط في المخزن!</p>
+            </div>
+            <form class="grid grid-cols-1 md:grid-cols-2 gap-6 text-right">
+                <div>
+                    <label class="block mb-2 font-bold text-sm text-gray-300">الاسم الكامل</label>
+                    <input type="text" placeholder="مثال: أحمد محمد" class="p-4 rounded-xl input-field text-white w-full">
+                </div>
+                <div>
+                    <label class="block mb-2 font-bold text-sm text-gray-300">رقم الموبايل</label>
+                    <input type="tel" placeholder="01xxxxxxxxx" class="p-4 rounded-xl input-field text-white w-full">
+                </div>
+                <div class="md:col-span-2">
+                    <label class="block mb-2 font-bold text-sm text-gray-300">العنوان بالتفصيل</label>
+                    <textarea rows="3" placeholder="المحافظة، المدينة، اسم الشارع" class="w-full p-4 rounded-xl input-field text-white"></textarea>
+                </div>
+                <button type="submit" class="md:col-span-2 bg-blue-600 hover:bg-blue-500 text-white font-black py-5 rounded-xl btn-glow transition-all text-xl shadow-lg shadow-blue-500/30">إرسال الطلب (الدفع عند الاستلام)</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center border-t border-gray-900">
+        <div class="text-3xl font-black text-blue-500 mb-4 tracking-tighter">BHA <span class="text-white">AI</span></div>
+        <p class="text-gray-500 text-sm">تم التصميم باحترافية بواسطة BHA لخدمات خمسات</p>
+        <div class="mt-6 flex justify-center gap-6 text-gray-400 text-xs">
+            <span>سياسة الخصوصية</span>
+            <span>شروط الاستخدام</span>
+            <span>اتفاقية الضمان</span>
+        </div>
+    </footer>
+
+</body>
+</html>
